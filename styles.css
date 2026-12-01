@@ -185,7 +185,6 @@ h2 { margin: 0; font: 800 clamp(41px, 5vw, 67px)/1.01 var(--display); letter-spa
 .faq-list details p { max-width: 480px; margin: -4px 30px 18px 0; color: #4c636f; font-size: 11px; line-height: 1.8; }
 
 .booking-section { position: relative; display: grid; grid-template-columns: .8fr 1.2fr; gap: 9vw; padding: 90px clamp(35px, 12vw, 175px); overflow: hidden; background: var(--blue); }
-.booking-decoration { position: absolute; top: -85px; left: -80px; color: #ffffff4d; font-size: 250px; }
 .booking-copy { position: relative; z-index: 1; }
 .booking-text-only { grid-template-columns: 1fr; justify-items: center; }
 .booking-text-only .booking-copy { display: grid; justify-items: center; width: min(100%, 650px); text-align: center; }
