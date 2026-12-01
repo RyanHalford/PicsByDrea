@@ -1,0 +1,35 @@
+{
+  "aboutImage": "photos/about/drea.jpg",
+  "slides": [
+    {
+      "src": "photos/showcase/20261201_220428271_iOS.jpg",
+      "alt": "A couple sharing a happy moment beside their truck in the golden light",
+      "caption": "the just-us kind of love",
+      "category": "couples"
+    },
+    {
+      "src": "photos/showcase/20261201_220427824_iOS.jpg",
+      "alt": "A woman in a patterned dress looking back in a sunlit green field",
+      "caption": "a little golden-hour glow",
+      "category": "portraits"
+    },
+    {
+      "src": "photos/showcase/20261201_220428066_iOS.jpg",
+      "alt": "A woman in a white dress sitting among the summer greenery",
+      "caption": "soft summer kind of day",
+      "category": "portraits"
+    },
+    {
+      "src": "photos/showcase/20261201_220428473_iOS.jpg",
+      "alt": "A woman smiling in a white sweater outdoors",
+      "caption": "just you being you",
+      "category": "portraits"
+    },
+    {
+      "src": "photos/showcase/20261201_220512135_iOS.jpg",
+      "alt": "A woman spending a sunny afternoon with two goats",
+      "caption": "the wonderfully unexpected bits",
+      "category": "lifestyle"
+    }
+  ]
+}
